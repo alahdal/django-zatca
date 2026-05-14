@@ -1,0 +1,7 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+recursive-include src/django_zatca/migrations *.py
+recursive-include src/django_zatca py.typed
+global-exclude __pycache__
+global-exclude *.py[cod]
